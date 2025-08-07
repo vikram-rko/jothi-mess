@@ -133,26 +133,7 @@ class _SalesHistoryScreenState extends State<SalesHistoryScreen> {
         return Column(
           children: [
             _buildFilterChips(),
-            Padding(
-              padding:
-                  const EdgeInsets.symmetric(horizontal: 16, vertical: 4),
-              child: Container(
-                width: double.infinity,
-                padding: const EdgeInsets.all(12),
-                decoration: BoxDecoration(
-                  color: Colors.green.shade50,
-                  borderRadius: BorderRadius.circular(8),
-                  border: Border.all(color: Colors.green),
-                ),
-                child: Text(
-                  'Total Sales: ₹ ${totalAmount.toStringAsFixed(0)}',
-                  style: const TextStyle(
-                    fontSize: 16,
-                    fontWeight: FontWeight.bold,
-                  ),
-                ),
-              ),
-            ),
+
             Expanded(
               child: ListView.builder(
                 padding: const EdgeInsets.all(12),

@@ -17,14 +17,13 @@ class _MainScreenState extends State<MainScreen> {
   final List<Widget> _pages = const [
     HomeScreen(),
     SalesHistoryScreen(),
-    DashboardScreen(),
     BillCalculatorScreen(),
   ];
 
   final List<String> _titles = const [
     'Food Menu',
     'Sales History',
-    'Dashboard',
+//     'Dashboard',
     'Bill Calculator',
   ];
 
@@ -47,7 +46,7 @@ class _MainScreenState extends State<MainScreen> {
         items: const [
           BottomNavigationBarItem(icon: Icon(Icons.restaurant_menu), label: 'Menu'),
           BottomNavigationBarItem(icon: Icon(Icons.history), label: 'History'),
-          BottomNavigationBarItem(icon: Icon(Icons.bar_chart), label: 'Dashboard'),
+//           BottomNavigationBarItem(icon: Icon(Icons.bar_chart), label: 'Dashboard'),
           BottomNavigationBarItem(icon: Icon(Icons.calculate), label: 'Calculator'),
         ],
       ),
